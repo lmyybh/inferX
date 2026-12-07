@@ -52,3 +52,6 @@ class DeviceConfig:
 class EngineConfig:
     model_config: ModelConfig
     device_config: DeviceConfig
+
+    page_size: int = 64
+    num_pages: int = 1000  # todo: delete
